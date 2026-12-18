@@ -4,11 +4,11 @@ title: "Haywood, Denny & Miller"
 tag: "Client project · Product owner & builder"
 summary: "A lean, credibility-first website for a Durham law firm, designed around what the firm actually needed rather than industry convention."
 hook: "A law firm website built for trust, not leads."
-intro: "I redesigned and rebuilt the website for Haywood, Denny & Miller, L.L.P., a Durham law firm, and I own its maintenance after launch."
+intro: "I redesigned and rebuilt the website for Haywood, Denny & Miller, L.L.P., a Durham law firm, and I own its ongoing maintenance."
 role: "Sole product owner, designer, and builder"
 timeline: "October 2026 – present"
-status: "In final review with the partners"
-liveUrl: "https://hdmllp.com (once launched)"
+status: "Live since December 2026"
+liveUrl: "https://www.hdmllp.com"
 thumbnail:
   src: "../../assets/work/hdm/thumbnail.png"
   alt: "Haywood, Denny & Miller, L.L.P. seal logo, established 1955"
@@ -65,18 +65,18 @@ I built the site from scratch with Astro as a static site: no WordPress, databas
 
 The work ran in defined steps. A step wasn't done until a smoke test of the new work and a full regression of everything built so far both passed, with automated tests checking every page at phone, tablet, and desktop widths.
 
-The new site keeps the old page addresses, so existing links and bookmarks keep working. Because email runs on the same domain, the switch changes only the two website records. Before it, I'll confirm with the firm's IT vendor where email is hosted and record every DNS record as a rollback plan; after it, I'll test email in both directions.
+The new site keeps the old page addresses, so existing links and bookmarks keep working. Because email runs on the same domain, the switch was planned to change only the website records and leave the email records alone.
 
 ## What changed after feedback
 
 Early on, the firm told me they didn't want the site to generate leads. Most of their work comes from insurance carriers and referrals, so the site's job is credibility. I took out every contact form, "schedule a consultation" button, and pop-up, and listed contact details only as reference information.
 
-I also flagged claims that need the firm's approval before launch, like the firm-wide "AV Rated" line, since the current site attributes that rating to only one partner.
+I also flagged claims that needed the firm's approval before launch, like the firm-wide "AV Rated" line, since the previous site's attorney bios listed that rating for only one partner. The firm signed off before the site went live.
 
 ## Results
 
 - **Page speed:** Google PageSpeed Insights performance went from 71 to 100 on mobile and from 80 to 100 on desktop (measured October 2026).
-- **Status:** In final review with the partners. The new site replaces the current one at hdmllp.com after their written sign-off.
+- **Launched:** The new site went live at [hdmllp.com](https://www.hdmllp.com) in December 2026, replacing the previous one.
 
 ## What I learned
 
